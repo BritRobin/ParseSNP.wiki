@@ -7,7 +7,7 @@ ParseSNP is a standalone genetic research tool that works with RAW DNA data from
 
 
 A more powerful feature is that ParseSNP allows you to create a 'Pathogenics' file of genetic risk factors obtained from medical publications.
-<img width="986" height="362" alt="Pathogen" src="https://github.com/user-attachments/assets/38a6f6b3-59d3-4487-8a4b-71d810c389d2" /><br>
+<img width="986" height="362" alt="Pathogen" src="https://github.com/user-attachments/assets/38a6f6b3-59d3-4487-8a4b-71d810c389d2" />
 
 ***
 
