@@ -12,3 +12,6 @@ A more powerful feature is that ParseSNP allows you to create a 'Pathogenics' fi
 ***
 At the bottom of the windows will be an estimated Statistical risk number and the MD5 Hash of the PPI file so you know it matches the original file.
 <img width="989" height="240" alt="listbottom" src="https://github.com/user-attachments/assets/c82e80d7-b9b0-4472-b592-65ce97a0cf96" />
+<br><br>
+There is functionality to build a Pathogenics (.PPI) file. Though if you find it easier, you can edit the saved draft version in your favourite text editor!
+<img width="987" height="492" alt="Patho" src="https://github.com/user-attachments/assets/34935c00-7830-4204-980d-e572d231fb3f" />
