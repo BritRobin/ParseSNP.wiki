@@ -1,4 +1,9 @@
 ## Welcome to the ParseSNP wiki!
 
 ParseSNP is a standalone genetic research tool that works with RAW DNA data from various consumer genetic sequencing resources such as AncestryDNA and You2Me. ParseSNP enables you to load the entire RAW data file into memory and search it for individual RSIDs, which you can choose to add to a project file.
+
+
+<img width="988" height="312" alt="FileMenu" src="https://github.com/user-attachments/assets/53b67627-b286-4aa2-bc6d-2a38610746b5" />
+
+
 A more powerful feature is that ParseSNP allows you to create a 'Pathogenics' file of genetic risk factors obtained from medical publications.
